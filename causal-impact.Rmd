@@ -27,11 +27,5 @@ We need to learn $z_t$ from covariates $x_1 ... x_M$
 $$
 z_t = \sum_{m=1}^M \beta_m x_t^{(m)}
 $$
-where $\beta_m$ is a parameter that the model needs to learn
+where $\beta_m$ is a parameter that the model needs to learn.
 
-
-
-
-```{r}
-
-```
