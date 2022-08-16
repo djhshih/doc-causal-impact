@@ -1,0 +1,37 @@
+
+
+Data series $y$
+Intervention occurs at $T$
+
+Data in the pre-intervention period
+$$
+y_1 ... y_T
+$$
+Data in the post-intervention period
+$$
+y_{T+1} ... y_{N}
+$$
+Learn pattern from $y_1 ... y_T$ and predict $y_{T+1} ... y_{N}$.
+
+In the pre-intervention period, for $t \le T$,
+$$
+y_t = v_t + z_t
+$$
+$v_t$ is a two-layer Markov process
+$$
+v_t = f(v_t \mid v_{t-1})
+$$
+$z_t$ summarizes effects from external processes
+We need to learn $z_t$ from covariates $x_1 ... x_M$
+
+$$
+z_t = \sum_{m=1}^M \beta_m x_t^{(m)}
+$$
+where $\beta_m$ is a parameter that the model needs to learn
+
+
+
+
+```{r}
+
+```
